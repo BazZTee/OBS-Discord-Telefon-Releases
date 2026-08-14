@@ -42,6 +42,12 @@ Das Plugin überwacht mit einem eigenen Discord-Bot einen ausgewählten Voice-Ch
 
 Die jeweils aktuelle Version findest du im Bereich **Releases** dieses GitHub-Repositories.
 
+**Aktuelle Version: 1.3.3**
+
+SHA-256 des Installers:
+
+`66f110d1cece73e6e242dadd8171705dea427c122e0273f1f2f1240a0fc1ecd4`
+
 ### Installation Schritt für Schritt
 
 1. Öffne rechts auf dieser Seite den Bereich **Releases**.
@@ -147,7 +153,7 @@ Wenn du das Plugin zum ersten Mal verwendest, gehe am besten in dieser Reihenfol
 1. 🤖 Discord-Bot im Discord Developer Portal anlegen.
 2. 🔑 Bot-Token in das OBS-Dock eintragen und prüfen.
 3. ➕ Bot über das Dock auf den eigenen Discord-Server einladen.
-4. 🔄 Token erneut prüfen.
+4. 🔄 Kurz warten, bis die Serverliste automatisch aktualisiert wurde. Falls nötig, **Aktualisieren** drücken.
 5. 🖥️ Discord-Server auswählen.
 6. 🔊 Voice-Channel auswählen.
 7. 🎚️ Eine Discord-Audioquelle aus dem OBS-Audiomixer auswählen.
@@ -197,7 +203,9 @@ Für die Überwachung des Voice-Channels benötigt das Plugin einen eigenen Disc
 16. Wähle deinen Discord-Server aus.
 17. Bestätige die Einladung.
 18. Kehre zu OBS zurück.
-19. Klicke erneut auf **Token prüfen**.
+19. Warte kurz, bis das Dock die Serverliste automatisch aktualisiert und den neu erkannten Server auswählt.
+20. Falls der Server nicht erscheint, klicke neben der Serverauswahl auf **Aktualisieren**.
+21. Wähle anschließend den gewünschten Voice-Channel aus.
 
 Danach sollten deine verfügbaren **Server und Voice-Channels** auswählbar sein.
 
@@ -247,12 +255,14 @@ Nach erfolgreicher Einrichtung des Bots kannst du festlegen, welchen Voice-Chann
 
 Hier wählst du den Discord-Server aus, auf den du den Bot eingeladen hast.
 
+Nach einer Bot-Einladung aktualisiert das Dock die Serverliste automatisch. Mit **Aktualisieren** kannst du die Liste zusätzlich jederzeit manuell neu laden.
+
 ### 🔊 Voice-Channel
 
 Hier wählst du den Sprachkanal aus, den das Plugin überwachen soll.
 
 > 💡 Wenn ein Server oder Voice-Channel fehlt, prüfe zuerst, ob der Bot wirklich auf dem Server vorhanden ist.  
-> Klicke anschließend erneut auf **Token prüfen**.
+> Klicke anschließend neben der Serverauswahl auf **Aktualisieren**.
 
 [⬆️ Zurück zum Inhaltsverzeichnis](#inhalt)
 
@@ -419,9 +429,11 @@ Ist dieses Häkchen aktiviert, wird der Klingelton abgespielt, sobald eine weite
 
 ### ☎️ Telefonfilter ab zwei Teilnehmern automatisch aktivieren
 
-Ist dieses Häkchen aktiviert, schaltet das Plugin den Telefonfilter automatisch ein, sobald sich mindestens **zwei Personen** im überwachten Voice-Channel befinden.
+Dieses Häkchen ist ab Version **1.3.3 standardmäßig aktiviert**.
 
-Sinkt die Anzahl wieder auf höchstens **eine Person**, wird der Filter automatisch ausgeschaltet.
+Ist es aktiviert, schaltet das Plugin den Telefonfilter automatisch ein, sobald sich mindestens **zwei Personen** im überwachten Voice-Channel befinden.
+
+Sinkt die Anzahl wieder auf höchstens **eine Person**, wird der Filter automatisch ausgeschaltet. Wenn du das Häkchen bewusst entfernst, bleibt diese Auswahl gespeichert.
 
 ---
 
