@@ -1,0 +1,41 @@
+name: Publish v1.3.3
+
+on:
+  push:
+    branches:
+      - release/1.3.3
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout release payload
+        uses: actions/checkout@v5
+
+      - name: Assemble installer
+        shell: bash
+        run: |
+          mkdir -p release-assets
+          cat release-parts/part-*.bin > "release-assets/OBS Discord Telefon Effekt by BazZTee - Setup 1.3.3 x64.exe"
+
+      - name: Verify installer
+        shell: bash
+        run: |
+          echo "66f110d1cece73e6e242dadd8171705dea427c122e0273f1f2f1240a0fc1ecd4  release-assets/OBS Discord Telefon Effekt by BazZTee - Setup 1.3.3 x64.exe" | sha256sum --check
+
+      - name: Publish GitHub release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.3.3 \
+            "release-assets/OBS Discord Telefon Effekt by BazZTee - Setup 1.3.3 x64.exe" \
+            --repo "${{ github.repository }}" \
+            --target "${{ github.sha }}" \
+            --title "OBS Discord Telefon Effekt by BazZTee 1.3.3" \
+            --notes-file RELEASE_NOTES_1.3.3.md \
+            --latest
