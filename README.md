@@ -10,7 +10,7 @@ Das Plugin überwacht mit einem eigenen Discord-Bot einen ausgewählten Voice-Ch
 
 1. Öffne rechts auf dieser Seite den Bereich **Releases**.
 2. Öffne die neueste Version.
-3. Lade unter **Assets** die Datei `OBS Discord Telefon Effekt by BazZTee - Setup … x64.exe` herunter.
+3. Lade unter **Assets** die Datei `OBS.Discord.Telefon.Effekt.by.BazZTee.-.Setup.…x64.exe` herunter. Die Punkte im Dateinamen sind normal: GitHub ersetzt Leerzeichen bei Release-Dateien automatisch durch Punkte.
 4. Beende OBS Studio vollständig. Prüfe bei Problemen im Windows-Task-Manager, ob `obs64.exe` wirklich beendet ist.
 5. Starte die heruntergeladene EXE.
 6. Der Installer muss als Ziel den OBS-Hauptordner verwenden. Normalerweise ist das `C:\Program Files\obs-studio`.
