@@ -19,6 +19,25 @@ Das Plugin überwacht mit einem eigenen Discord-Bot einen ausgewählten Voice-Ch
 
 Eine vorhandene Version kann direkt überinstalliert werden. Bot-Token, Szenen, Profile und Dock-Einstellungen bleiben dabei erhalten.
 
+## Wenn Windows beim Start des Installers warnt
+
+Der Installer ist derzeit nicht kostenpflichtig code-signiert. Deshalb kann Microsoft Defender SmartScreen beim ersten Start **„Der Computer wurde durch Windows geschützt“** anzeigen. Gehe nur weiter, wenn du die EXE direkt aus dem Bereich **Releases** dieses Repositories geladen hast.
+
+1. Prüfe, dass die Datei `OBS.Discord.Telefon.Effekt.by.BazZTee.-.Setup.…x64.exe` heißt und aus diesem offiziellen GitHub-Repository stammt.
+2. Klicke im SmartScreen-Fenster auf **Weitere Informationen**.
+3. Klicke anschließend auf **Trotzdem ausführen**.
+4. Bestätige eine eventuell folgende Windows-Benutzerkontenabfrage mit **Ja**.
+
+Wähle **Nicht ausführen**, wenn die Datei von einer anderen Webseite, aus einer unbekannten Nachricht oder aus einem fremden Repository stammt.
+
+### Meldung „Ordner existiert bereits“
+
+Bei einer Erstinstallation und besonders beim Überinstallieren ist es normal, dass der OBS-Ordner bereits vorhanden ist. Zeigt der Installer den üblichen Ordner `C:\Program Files\obs-studio` an, klicke auf **Ja**, um in diesen vorhandenen OBS-Ordner zu installieren.
+
+Klicke auf **Nein**, wenn ein anderer oder unbekannter Ordner angezeigt wird. Wähle danach den tatsächlichen OBS-Hauptordner aus. Darin muss die Datei `bin\64bit\obs64.exe` vorhanden sein.
+
+Die Installation in den vorhandenen OBS-Ordner löscht keine Szenen, Profile oder persönlichen Einstellungen. Sie ergänzt beziehungsweise ersetzt nur die Dateien des Discord-Telefon-Plugins. OBS muss während der Installation vollständig beendet sein.
+
 ## Empfohlene Reihenfolge bei der ersten Einrichtung
 
 1. Discord-Bot im Discord Developer Portal anlegen.
