@@ -4,6 +4,8 @@ Offizieller öffentlicher **Download- und Hilfebereich** für das OBS-Plugin **D
 
 Das Plugin überwacht mit einem eigenen Discord-Bot einen ausgewählten Voice-Channel. Sobald eine weitere Person beitritt, kann automatisch ein **Klingelton** abgespielt und auf einer ausgewählten OBS-Audioquelle ein **Telefonhörer-Effekt** aktiviert werden.
 
+Die verfügbaren Discord-Server werden nach einer Bot-Einladung automatisch aktualisiert und können über **Aktualisieren** jederzeit manuell neu geladen werden.
+
 > 🔒 **Hinweis:** Dieses Repository enthält ausschließlich fertige Downloads, Versionshinweise und die Bedienungsanleitung.  
 > Der private Quellcode und persönliche Einstellungen werden hier nicht veröffentlicht.
 
